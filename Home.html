@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+	<title>HariSagar Traders - Reliable Seafood Supplier</title>
+<style>
+
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Lato',sans-serif;
+        }
+
+
+	.hero-image {
+	padding-top: 70px;
+	}
+
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+	
+	.footer-logo-img {
+   	 height: 50px; /* Adjust as needed */
+    	 width: auto;
+   	 transition: all 0.3s ease;
+	 margin-top: -10px;
+
+	}	
+
+	.footer-logo-img:hover {
+    	transform: scale(1.05);
+    	filter: brightness(1) invert(0); /* Reverts to original color on hover */
+	}
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 60px 0;
+        }
+
+        h2{
+            margin-bottom: 15px;
+            color: #000000;
+	    font-size: 28px;
+	  }
+
+	h3{
+            margin-bottom: 20px;
+            color: #000000;
+	    font-size: 28px;
+	    margin-top: -60px;
+        }
+
+	h6{
+            padding-left: 30px;
+	    font-size: 16px;
+
+        }
+
+	h5{
+		margin-top: -50px;
+               font-size: 28px;
+        }
+
+
+	
+        p {
+            margin-bottom: 15px;
+	    font-size: 16px;
+        }
+	
+	li {		
+		font-size: 16px;
+	}
+
+	
+	i {
+		padding-left: 260px;
+		
+	}
+	
+	
+        a {
+            text-decoration: none;
+            color: #005b96;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #000000;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: background 0.3s;
+	    font-size: 20px;
+        }
+
+        .btn:hover {
+            background: #6754E9;
+        }
+
+
+	/* Image Banner Styles */
+.image-banner {
+    padding: 60px 0;
+    background: #FFFFFF;
+    text-align: center;
+}
+
+.banner-title {
+    padding: 0px;
+}
+
+.banner-image {
+    width: 100%;
+    max-height: 417px;
+    object-fit: auto;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin: 10px 0;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .image-banner {
+        padding: 40px 0;
+	}
+    
+    .banner-image {
+        max-height: 250px;
+    }
+
+}
+
+
+
+.responsive-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Mobile-specific adjustments */
+@media (max-width: 767px) {
+    .responsive-image {
+        max-height: 300px;
+        object-fit: cover; /* For consistent mobile cropping */
+    }
+}
+
+/* Desktop-specific adjustments */
+@media (min-width: 768px) {
+    .responsive-image {
+        max-height: 600px;
+        }
+}
+
+
+
+        /* Header Styles */
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+         
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            font-weight: 500;
+            transition: color 0.3s;
+	    color: black;
+        }
+
+        nav ul li a:hover {
+            color: #6754E9;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+ 	.hero {
+	    background:linear-gradient(to bottom, #E9E5FF, white);
+	    background-size: cover;
+            background-position: center;
+            color: black;
+            text-align: center;
+            padding: 180px 0 100px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            color: black;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        /* About Section */
+        .about {
+            background: white;
+	    margin-top: -100px;
+        }
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .about-text {
+            flex: 1;
+	    font-size: 20px;
+        }
+
+
+
+        /* Services Section */
+        .services {
+            background: #FFFFFF;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+
+        }
+
+        .service-card {
+            background: white;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+	    border: 1px solid #e0e0e0; /* Light gray border */
+	     margin-top: 20px;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+	 .banner-title {
+            color: #000000;
+            margin-bottom: 15px;
+	    text-align: center;
+        }
+
+	.banner-para {
+	    text-align: center;
+	    font-size: 20px;
+	}
+
+        .service-card h3 {
+            color: #000000;
+            margin-bottom: 15px;
+        }
+
+        .service-card i {
+            font-size: 40px;
+            color:#6754E9;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        /* Products Section */
+        .products {
+            background: #FFFFFF;
+        }
+
+        .tabs {
+            display: flex;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .tab-btn {
+            padding: 10px 20px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            color: #454545;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s;
+	    font-size: 20px;
+        }
+
+        .tab-btn.active {
+            color: #6754E9;
+            border-bottom: 3px solid #6754E9;
+	    font-size: 20px;
+        }
+
+        .tab-content {
+            display: none;
+            padding: 20px;
+            background: #FFFFFF
+            border-radius: 5px;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-img {
+            height: 250px;
+            overflow: hidden;
+        }
+
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+	    border: 0.5px solid gray; /* Inner border */
+	    border-top-left-radius: 10px;
+	    border-top-right-radius: 10px;
+	   
+        }
+
+        .product-card:hover .product-img img {
+            transform: scale(1.1);
+	  
+	  
+        }
+
+        .product-info {
+            padding: 15px;
+        }
+
+        .product-info h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: white;
+        }
+
+        .contact-container {
+            display: flex;
+       }
+
+        .contact-info {
+            flex: 2;
+        }
+
+        
+        .contact-detail {
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .contact-detail ui {
+            font-size: 20px;
+            color: #6754E9;
+            margin-right: 15px;
+        }
+
+        .contact-form {
+            flex: 1;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+	     border: 1px solid #e0e0e0;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .form-group textarea {
+            height: 150px;
+        }
+
+
+	.fa-envelope {
+        color: black;
+	}
+
+	.contact-item i {
+	padding-left: 20px;
+	padding-bottom: 10px;
+	}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .contact-item {
+        padding: 6px 10px;
+    }
+    
+    .contact-item span {
+        font-size: 14px;
+    }
+}
+
+        /* Footer */
+        footer {
+            background: #E9E5FF;
+            color: black;
+            padding: 40px 0 20px;
+	    border: 1px solid #E9E5FF;
+	    border-top-left-radius: 50px;
+	    border-top-right-radius: 50px;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .footer-col h4 {
+            color: black;
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-col ul li a {
+            color: black;
+            transition: color 0.3s;
+        }
+
+        .footer-col ul li a:hover {
+            color: black
+;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            margin-bottom: 20px;
+            border-top: 1px solid rgba(0, 0, 0, 0.1);
+            font-size: 14px;
+            color: black;
+	
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .header-container {
+                padding: 15px;
+            }
+
+            nav {
+                position: fixed;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background: white;
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+                padding: 20px;
+                transform: translateY(-150%);
+                transition: transform 0.3s;
+            }
+	   
+            nav.active {
+                transform: translateY(0);
+            }
+
+            nav ul {
+                flex-direction: column;
+            }
+
+            nav ul li {
+                margin: 0 0 15px 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero {
+                padding: 150px 20px 80px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .about-content {
+                flex-direction: column;
+            }
+
+            .contact-container {
+                flex-direction: column;
+            }
+
+            .tabs {
+                overflow-x: auto;
+                flex-wrap: nowrap;
+                white-space: nowrap;
+                padding-bottom: 10px;
+            }
+
+            .tab-btn {
+                padding: 10px 15px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9S4X1ZPM9Y"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9S4X1ZPM9Y');
+</script>
+
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+	
+	<div class="logo">
+    <img src="https://i.ibb.co/1G2L2prQ/Hari-Sagar-Logo.png" alt="HariSagar Logo" style="height: 50px;">
+</div>
+
+           
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+   
+	<section class="hero" id="home">
+        <div class="container">
+            <h1>Premium Seafood from India</h1>
+            <p class="about-text">Connecting international seafood importers with the finest Indian seafood products. Cuttlefish | Shrimps | Frozen Fish</p>
+
+            <a href="#contact" class="btn">Get in Touch</a>
+        </div>
+</br>
+</br> 
+ </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+	
+            <div class="about-content">
+
+		<div class="video-fallback">
+<iframe width="440" height="260" src="https://www.youtube.com/embed/H93NFjdw19E?si=EHmwFb7TBM-CTF_S" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+		 <div class="about-text">
+		<h2>Welcome To HariSagar Traders</h2>
+
+                    <p class="about-text">HariSagar is a trusted seafood trading company based in India, dedicated to connecting international seafood importers with the finest Indian seafood products.</p>
+                    <p class="about-text">With years of experience in the seafood industry, we have built strong relationships with reliable suppliers across India's coastal regions, ensuring consistent quality and competitive pricing for our clients.</p>
+                    <p class="about-text">Our team of seafood experts understands the global market requirements and works diligently to meet the specific needs of each client, from small specialty shops to large importers.</p>
+                </div>
+	        </div>
+        </div>
+  </<section>
+
+
+<section class="product-line">
+    <picture>
+        <!-- Square crop for mobile -->
+        <source media="(max-width: 767px)" 
+                srcset="https://i.ibb.co/k6xD3mpC/line-2.png">
+        
+        <!-- Wide crop for desktop -->
+        <source media="(min-width: 768px)" 
+                srcset="https://i.ibb.co/B2HsZfY5/line.png">
+        
+        <img src="https://i.ibb.co/B2HsZfY5/line.png" 
+             alt="Fresh Indian seafood" 
+             class="responsive-image">
+    </picture>
+
+	<!-- Image Banner Section -->
+
+	<section class="image-banner">
+        	<div class="container">
+		  	  <h5 class="banner-title">Our Products</h5>
+               
+            	<div class="banner-image-container">
+                <img src="https://i.ibb.co/B2yJ84VW/Hari-Sagar-Seafood.jpg"class="banner-image">
+             </div>
+         </div>
+   	
+</section class="image-banner">
+
+
+    <!-- Products Section -->
+        <div class="container">
+            
+            
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="Cephalopods">Cephalopods</button>
+                <button class="tab-btn" data-tab="Shrimps">Shrimps</button>
+                <button class="tab-btn" data-tab="Fish">Fish</button>
+                
+                
+            </div>
+            
+            <div class="tab-content active" id="Cephalopods">
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/PZ6C9RKT/Products-1.jpg" alt="Whole Squid">
+                        </div>
+                        <div class="product-info">
+                            <h4>Squid Whole Cleaned</h4>
+                            <p>LOLIGO DUVAUCELI</p>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-img">
+                        <img src="https://i.ibb.co/WNb56Z7T/10.jpg" alt="Squid Whole">
+                        </div>
+                        <div class="product-info">
+                            <h4>Squid Whole</h4>
+                            <p>LOLIGO DUVAUCELI</p>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/gL0sMF8F/14.jpg" alt="Cut Squid">
+                        </div>
+                        <div class="product-info">
+                            <h4>Cut Squid</h4>
+                            <p>LOLIGO DUVAUCELI</p>
+                        </div>
+                    </div>
+
+			<div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/2Y3kjLBR/13.jpg" alt="Skinless Cut Squid">
+                        </div>
+                        <div class="product-info">
+                            <h4>Skinless Cut Squid</h4>
+                            <p>LOLIGO DUVAUCELI</p>
+                        </div>
+                    </div>
+
+			<div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/MFnJMbs/Products-2.jpg" alt="Baby Squid">
+                        </div>
+                        <div class="product-info">
+                            <h4>Baby Squid</h4>
+                            <p>LOLIGO DUVAUCELI</p>
+                        </div>
+                    </div>
+
+			<div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/pj9C3zZv/Needle-Squid.jpg" alt="Needle Squid">
+                        </div>
+                        <div class="product-info">
+                            <h4>Needle Squid</h4>
+                            <p>DORYTEUTHIS SIBOGAE</p>
+                        </div>
+                    </div>
+
+			<div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/JR0rJVTm/CF-Whole-1.jpg" alt="CF Whole">
+                        </div>
+                        <div class="product-info">
+                            <h4>CF Whole</h4>
+                            <p>SEPIA PHARAONIS</p>
+                        </div>
+                    </div>
+
+
+			<div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/8DX12hHJ/6.jpg" alt="Small CF">
+                        </div>
+                        <div class="product-info">
+                            <h4>Small CF</h4>
+                            <p>SEPIA ACULEATA</p>
+                        </div>
+                    </div>
+
+			<div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/tTzKMrLM/15.jpg" alt="Octopus">
+                        </div>
+                        <div class="product-info">
+                            <h4>Octopus</h4>
+                            <p>OCTOPUS MEMBRANACEUS</p>
+                        </div>
+                    </div>
+
+			<div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/0RkH4Zjj/17.jpg" alt="Cut Octopus">
+                        </div>
+                        <div class="product-info">
+                            <h4>Cut Octopus</h4>
+                            <p>OCTOPUS MEMBRANACEUS</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            
+            <div class="tab-content" id="Shrimps">
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/hJgTTfrg/18.jpg" alt="Black Tiger Shrimps">
+                        </div>
+                        <div class="product-info">
+                            <h4>Black Tiger Shrimps</h4>
+                            <p>HLSO,HL,PD,PDTO,PUD</p>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/tpFH5sR6/Products-3.jpg" alt="Vannamei Shrimps">
+                        </div>
+                        <div class="product-info">
+                            <h4>Vannamei Shrimps</h4>
+                            <p>HLSO,HL,PD,PDTO,PUD</p>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/prswS0qp/19.jpg" alt="Deep Sea Shrimps">
+                        </div>
+                        <div class="product-info">
+                            <h4>Deep Sea Shrimps</h4>
+                            <p>HLSO,HL,PD,PDTO,PUD</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="Fish">
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/0jRyHKHL/Products-5.jpg" alt="Ribbon Fish">
+                        </div>
+                        <div class="product-info">
+                            <h4>Ribbon Fish</h4>
+                            <p>Lepturacanthus savala</p>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/Gvjndx4M/Products-6.jpg" alt="Indian Mackerel">
+                        </div>
+                        <div class="product-info">
+                            <h4>Indian Mackerel</h4>
+                            <p>Rastrelliger kanagurta</p>
+                        </div>
+                    </div>
+
+			<div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/9mcQ4JkK/Products-7.jpg" alt="Red belly Reefcod">
+                        </div>
+                        <div class="product-info">
+                            <h4>Red belly Reefcod</h4>
+                            <p>Epinephelus diacanthus</p>
+                        </div>
+                    </div>
+
+			<div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/jF9Y3C7/Products-8.jpg" alt="silver pomfret">
+                        </div>
+                        <div class="product-info">
+                            <h4>Silver Pomfret</h4>
+                            <p>Pampus argenteus</p>
+                        </div>
+                    </div>
+
+			<div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/dsf9N6Yt/Products-9.jpg" alt="yellowfin tuna">
+                        </div>
+                        <div class="product-info">
+                            <h4>Yellowfin Tuna</h4>
+                            <p>Thunnus albacares</p>
+                        </div>
+                    </div>
+
+			<div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/tTXDx8bL/Products-12.jpg" alt="Mahi Mahi">
+                        </div>
+                        <div class="product-info">
+                            <h4>Mahi Mahi</h4>
+                            <p>Coryphaena hippurus</p>
+                        </div>
+                    </div>
+
+<div class="product-card">
+                        <div class="product-img">
+                            <img src="https://i.ibb.co/gFPNX4nz/Products-13.jpg" alt="Hilsa Fish">
+                        </div>
+                        <div class="product-info">
+                            <h4>Hilsa Fish</h4>
+                            <p>Hilsa ilisha</p>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+           
+
+<section class="product-line">
+    <picture>
+        <!-- Square crop for mobile -->
+        <source media="(max-width: 767px)" 
+                srcset="https://i.ibb.co/k6xD3mpC/line-2.png">
+        
+        <!-- Wide crop for desktop -->
+        <source media="(min-width: 768px)" 
+                srcset="https://i.ibb.co/B2HsZfY5/line.png">
+        
+        <img src="https://i.ibb.co/B2HsZfY5/line.png" 
+             alt="Fresh Indian seafood" 
+             class="responsive-image">
+    </picture>
+
+	<!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+	    
+	    <h5 class="banner-title">Our Services</h5>
+            <p class="banner-para">We provide comprehensive solutions to make your seafood importing process seamless and efficient.</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-file-contract"></i>
+                    <h3> Documentation</h3>
+                    <p>We handle all necessary export documentation to ensure smooth customs clearance and compliance.</p>
+		<ul class="service-features">
+            		<li>Export certificates</li>
+            		<li>Health certificates</li>
+            		<li>Customs clearance</li>
+			<li>Updates on order progress</li>
+       		</ul>
+                </div>
+                                
+                <div class="service-card">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Sourcing & Negotiating</h3>
+                    <p>We identify the best suppliers across India’s coastal regions and negotiate competitive prices on your behalf.</p>
+			<ul class="service-features">
+            		<li>Supplier verification</li>
+            		<li>Price negotiation</li>
+          	  	<li>Pre-purchase Support</li>
+             	 	</ul>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-ship"></i>
+                    <h3>Quality & Loading Inspection</h3>
+                    <p>We ensure that all products meet international quality standards and are properly loaded for shipping.</p>
+			<ul class="service-features">
+            		<li>Pre-shipment inspection</li>
+            		<li>Quality certification</li>
+          	  	<li>Loading supervision</li>
+             	 	</ul>
+                </div>
+                </div>
+        </div>
+    </section>
+<p class="banner-para">Before your purchase, we ensure every product meets your quality expectations—giving you the confidence and transparency you need to make the right decision.</p>
+</section>
+
+<picture>
+        <!-- Square crop for mobile -->
+        <source media="(max-width: 767px)" 
+                srcset="https://i.ibb.co/k6xD3mpC/line-2.png">
+        
+        <!-- Wide crop for desktop -->
+        <source media="(min-width: 768px)" 
+                srcset="https://i.ibb.co/B2HsZfY5/line.png">
+        
+        <img src="https://i.ibb.co/B2HsZfY5/line.png" 
+             alt="Fresh Indian seafood" 
+             class="responsive-image">
+    </picture>
+
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h5 class="banner-title">Contact Us</h5>
+            <p class="banner-para">Get in touch with our team to discuss your seafood sourcing needs.</p>
+            
+                   <div class="contact-form">
+		   <form action="https://formspree.io/f/mrblkpaq" method="POST">
+                        
+		        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+			                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                                           
+                        <div class="form-group">
+                            <label for="message">Enter Your Buying Requirements</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+    </section>
+
+</div>
+    </section>
+
+<footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+            	<img src="https://i.ibb.co/1G2L2prQ/Hari-Sagar-Logo.png" alt="HariSagar Logo" class="footer-logo-img">
+                    <p>Connecting international seafood importers with the finest Indian seafood products. Cephalopods | Shrimps | Frozen Fish</p>
+		      
+		    <div class="contact-detail">
+                        <ui class="fas fa-envelope"></ui>
+                        <div>
+                            <p>harisagar1203@gmail.com</p>
+                        </div>
+                    </div>
+
+		    <div class="contact-detail">
+                        <ui class="fas fa-phone-alt"></ui>
+                        <div>
+                            <p>+91 991368 4255</p>
+                        </div>
+                    </div>
+
+		   
+                </div> 
+<div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Documentation</a></li>
+                        <li><a href="#services">Sourcing</a></li>
+                        <li><a href="#services">Quality Inspection</a></li>
+                        <li><a href="#services">Loading Supervision</a></li>
+                    </ul>
+                </div>
+                
+                
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 HariSagar Trading Company.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const nav = document.querySelector('nav');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            nav.classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking on a link
+        const navLinks = document.querySelectorAll('nav ul li a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                nav.classList.remove('active');
+            });
+        });
+        
+        // Tab functionality
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const tabContents = document.querySelectorAll('.tab-content');
+        
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons and contents
+                tabBtns.forEach(btn => btn.classList.remove('active'));
+                tabContents.forEach(content => content.classList.remove('active'));
+                
+                // Add active class to clicked button
+                btn.classList.add('active');
+                
+                // Show corresponding content
+                const tabId = btn.getAttribute('data-tab');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 70,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+       
+</script>
+</body>
+</html>
